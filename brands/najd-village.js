@@ -1,5 +1,6 @@
 // NAJD VILLAGE (القرية النجدية) — QR menü konsepti (v2). Gerçek zincir, resmi bağlantı yok.
-// Ürün adı, açıklama ve fiyat kaynağı: najdvillage.com resmi menüsü: fiyat ve kalori (23.12.2026). Uydurma fiyat yok; adres ve puan bilinmediği için yazılmadı.
+// Ürün adı, açıklama ve fiyat kaynağı: najdvillage.com resmi menüsü: fiyat ve kalori (23.12.2026). Uydurma fiyat yok.
+// Telefon, adres, saat ve puan: Google Maps (26.12.2026), Riyad'da en çok yorumu olan şube.
 // Logo, renk ve font: brands/najd-village/site/ (markanın kendi sitesinden doğrulandı). Ürün görselleri: Google Flow, referans markanın kendi ürün fotoğrafları.
 // Düzen: sq/ = 600 px, sq/t/ = 320 px, hepsi aynı zemin + daire. QR menü: qr.html?b=najd-village (sadece Arapça)
 // Ürün: [ad, fiyat, null, görsel, açıklama, kalori]
@@ -12,7 +13,7 @@ window.BRAND = {
   currency: { ar: "ر.س", symbol: "sar", decimals: 2 },
   colors: {"bg": "#f8efe1", "fg": "#1d1d1b", "ink": "#1d1d1b", "muted": "#6b625a", "accent": "#6d0f0c", "accent2": "#f5e8d3", "line": "rgba(29,29,27,.1)"},
   fonts: {},
-  contact: {"phone": "920033511"},
+  contact: {"phone": "+966 9200 33511", "address": {"ar": "طريق أبي بكر الصديق، حي الملك سلمان، الرياض 12444"}, "mapsUrl": "https://maps.google.com/?cid=8517498666739664557", "rating": {"score": "4.0", "count": 14110}, "hours": {"ar": [["السبت – الأربعاء", "11:00 ص – 12:00 ص"], ["الخميس", "11:00 ص – 1:30 ص"], ["الجمعة", "12:00 م – 1:30 ص"]]}},
   menu: {
     "c0": [
       ["جريش", 35, null, "jareesh.webp", {"ar": "جريش مطهي بشوربة اللحم والحليب واللبن مزين بكشنة البصل واللومي"}, "120"],
@@ -55,13 +56,13 @@ window.BRAND = {
     ]
   },
   qr: {
-    theme: "clean", defaultView: "list", hideCount: true,
+    theme: "clean", feedback: {}, defaultView: "list", hideCount: true,
     imgDir: "sq/", thumbDir: "sq/t/",
     cover: "cover-qr.webp", coverRatio: "1/1",
     logo: "site/logo.svg",
     title: {"ar": "القرية النجدية"},
     subtitle: {"ar": "أكلات نجدية على أصولها"},
-    note: {"ar": "الأسعار والسعرات من موقع المطعم الرسمي، ديسمبر 2026، وقد تختلف في الفروع. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
+    note: {"ar": "الأسعار والسعرات من موقع المطعم الرسمي، ديسمبر 2026، وقد تختلف في الفروع. · العنوان والتقييم من خرائط Google لأحد فروع الرياض. · تصميم تجريبي غير رسمي · الصور مولّدة بالذكاء الاصطناعي"},
     cats: [
       {"ar": "الأطباق النجدية", "from": ["c0"], "icon": "jareesh.webp"},
       {"ar": "الأطباق الرئيسية", "from": ["c1"], "icon": "badia.webp"},
